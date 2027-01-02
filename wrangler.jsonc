@@ -1,0 +1,8 @@
+{
+  "name": "anchor-connect-zambia",
+  "compatibility_date": "2026-07-30",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "single-page-application"
+  }
+}
